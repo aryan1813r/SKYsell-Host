@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Preview — Mobile & Desktop</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            min-height: 100vh;
+            background: #e8e6e3;
+            font-family: -apple-system, BlinkMacSystemFont, sans-serif;
+            padding: 24px;
+        }
+
+        .preview-header {
+            text-align: center;
+            margin-bottom: 32px;
+        }
+
+        .preview-header h1 {
+            font-size: 24px;
+            color: #1a1a1a;
+            margin-bottom: 8px;
+        }
+
+        .preview-header p {
+            font-size: 14px;
+            color: #6b7280;
+        }
+
+        .preview-container {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 40px;
+            align-items: flex-start;
+            justify-content: center;
+            max-width: 1400px;
+            margin: 0 auto;
+        }
+
+        /* Mobile preview with phone frame */
+        .preview-section {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 16px;
+        }
+
+        .preview-section h2 {
+            font-size: 16px;
+            font-weight: 600;
+            color: #374151;
+        }
+
+        .phone-frame {
+            width: 320px;
+            max-width: 95vw;
+            aspect-ratio: 9 / 19.5;
+            max-height: 75vh;
+            background: #1a1a1a;
+            border-radius: 44px;
+            padding: 12px;
+            box-shadow: 
+                0 25px 50px rgba(0, 0, 0, 0.25),
+                0 0 0 2px #2d2d2d,
+                inset 0 0 0 2px rgba(255, 255, 255, 0.05);
+            position: relative;
+        }
+
+        .phone-notch {
+            position: absolute;
+            top: 12px;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 100px;
+            height: 28px;
+            background: #1a1a1a;
+            border-radius: 0 0 20px 20px;
+            z-index: 10;
+        }
+
+        .phone-screen {
+            width: 100%;
+            height: 100%;
+            border-radius: 36px;
+            overflow: hidden;
+            background: #fff;
+        }
+
+        .phone-screen iframe {
+            width: 100%;
+            height: 100%;
+            border: none;
+            display: block;
+        }
+
+        /* Desktop preview with browser frame */
+        .desktop-frame {
+            width: 100%;
+            max-width: 900px;
+            min-height: 600px;
+            background: #fff;
+            border-radius: 12px;
+            box-shadow: 
+                0 25px 50px rgba(0, 0, 0, 0.15),
+                0 0 0 1px rgba(0, 0, 0, 0.06);
+            overflow: hidden;
+        }
+
+        .desktop-frame-header {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            padding: 12px 16px;
+            background: #f3f4f6;
+            border-bottom: 1px solid #e5e7eb;
+        }
+
+        .desktop-frame-dots {
+            display: flex;
+            gap: 6px;
+        }
+
+        .desktop-frame-dots span {
+            width: 12px;
+            height: 12px;
+            border-radius: 50%;
+        }
+
+        .desktop-frame-dots span:nth-child(1) { background: #ef4444; }
+        .desktop-frame-dots span:nth-child(2) { background: #f59e0b; }
+        .desktop-frame-dots span:nth-child(3) { background: #22c55e; }
+
+        .desktop-frame-url {
+            flex: 1;
+            margin-left: 16px;
+            padding: 6px 12px;
+            background: #fff;
+            border-radius: 6px;
+            font-size: 12px;
+            color: #6b7280;
+            border: 1px solid #e5e7eb;
+        }
+
+        .desktop-frame-content {
+            width: 100%;
+            height: 600px;
+            overflow: auto;
+        }
+
+        .desktop-frame-content iframe {
+            width: 100%;
+            height: 100%;
+            min-height: 800px;
+            border: none;
+            display: block;
+        }
+
+        @media (max-width: 900px) {
+            .preview-container {
+                flex-direction: column;
+                align-items: center;
+            }
+
+            .desktop-frame {
+                max-width: 100%;
+            }
+        }
+
+        @media (max-width: 400px) {
+            .phone-frame {
+                border-radius: 36px;
+                padding: 10px;
+            }
+
+            .phone-screen {
+                border-radius: 28px;
+            }
+
+            .phone-notch {
+                width: 80px;
+                height: 22px;
+                border-radius: 0 0 16px 16px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="preview-header">
+        <h1>Preview — Mobile & Desktop</h1>
+        <p>Checkout page in both viewports</p>
+    </div>
+
+    <div class="preview-container">
+        <!-- Mobile view inside phone mockup -->
+        <div class="preview-section">
+            <h2>Mobile View</h2>
+            <div class="phone-frame">
+                <div class="phone-notch"></div>
+                <div class="phone-screen">
+                    <iframe src="checkout.html" title="Mobile checkout preview"></iframe>
+                </div>
+            </div>
+        </div>
+
+        <!-- Desktop view in browser frame -->
+        <div class="preview-section">
+            <h2>Desktop View</h2>
+            <div class="desktop-frame">
+                <div class="desktop-frame-header">
+                    <div class="desktop-frame-dots">
+                        <span></span>
+                        <span></span>
+                        <span></span>
+                    </div>
+                    <div class="desktop-frame-url">checkout.html</div>
+                </div>
+                <div class="desktop-frame-content">
+                    <iframe src="checkout.html" title="Desktop checkout preview"></iframe>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

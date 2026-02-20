@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Thank You — Soulmate Sketch</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700&family=Poppins:wght@400;500;600;700&family=Inter:wght@400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="thankYou.css">
+</head>
+<body class="thankyou-page">
+    <div class="thankyou-bg"></div>
+    <div class="thankyou-sparkle-dust"></div>
+    <div class="thankyou-floating-hearts" id="thankyou-floating-hearts"></div>
+
+    <!-- Thank You Hero Section -->
+    <section class="thankyou-hero">
+        <div class="thankyou-hero-bg"></div>
+        <div class="thankyou-sparkle-overlay"></div>
+        <div class="thankyou-hearts" id="thankyou-hearts"></div>
+        <div class="thankyou-hero-content">
+            <div class="thankyou-check-icon">✓</div>
+            <h1 class="thankyou-title">Thank You 💖</h1>
+            <p class="thankyou-status">Your Soulmate Sketch Is In Progress</p>
+            <p class="thankyou-desc">Our astrologers have started working on your personalized sketch.</p>
+            <div class="thankyou-badge">Sketch Creation Started 🔮</div>
+        </div>
+    </section>
+
+    <main class="thankyou-main">
+
+        <!-- Order Summary Card -->
+        <section class="thankyou-order-card">
+            <div class="order-summary-left">
+                <h3 class="order-heading">Order Summary</h3>
+                <div class="order-divider"></div>
+                <p class="order-id">Order ID: <span id="order-id">#67348</span></p>
+                <div class="order-divider"></div>
+                <p class="order-item">Soulmate Sketch + 3 Free Readings</p>
+                <p class="order-includes-label">Included:</p>
+                <ul class="order-includes-list">
+                    <li>Personalized Sketch</li>
+                    <li>Love Report</li>
+                    <li>Psychic Reading</li>
+                    <li>Crush Guide</li>
+                </ul>
+                <div class="order-divider"></div>
+                <p class="order-total">Total Paid <span id="total-paid">₹489</span></p>
+            </div>
+            <div class="order-progress-flow">
+                <div class="flow-node done">✓</div>
+                <div class="flow-line"></div>
+                <div class="flow-node done">✓</div>
+                <div class="flow-line"></div>
+                <div class="flow-node"></div>
+            </div>
+            <div class="order-summary-right">
+                <h3 class="payment-heading">Secure Payment <span class="diamond">◆</span></h3>
+                <p class="payment-label">Total paid</p>
+                <p class="payment-amount" id="payment-amount">₹489</p>
+                <p class="payment-status"><span class="status-icon">✓</span> Payment Success <span class="padlock">🔒</span></p>
+            </div>
+        </section>
+
+        <!-- Delivery Timeline Progress -->
+        <section class="thankyou-delivery-progress">
+            <div class="delivery-progress-bar">
+                <div class="delivery-node glow done"><span>Order</span></div>
+                <div class="delivery-line"><div class="delivery-line-fill"></div></div>
+                <div class="delivery-node glow done"><span>Processing</span></div>
+                <div class="delivery-line"><div class="delivery-line-fill"></div></div>
+                <div class="delivery-node glow"><span>Delivery</span></div>
+            </div>
+            <p class="delivery-time">24–48 hours</p>
+        </section>
+
+        <!-- Bonuses Unlocked -->
+        <section class="thankyou-bonuses">
+            <h2 class="bonuses-heading">Bonuses Unlocked ❤️</h2>
+            <p class="bonuses-cta">Join WhatsApp To Receive Your Sketch Faster.</p>
+            <div class="bonuses-cards">
+                <div class="bonus-card">
+                    <div class="bonus-ribbon"><span class="bonus-free">FREE</span></div>
+                    <h4>Love Report</h4>
+                    <p>Reveals where & when you're most likely to meet your soulmate.</p>
+                </div>
+                <div class="bonus-card">
+                    <div class="bonus-ribbon"><span class="bonus-free">FREE</span></div>
+                    <h4>Psychic Reading</h4>
+                    <p>Activates your attraction energy to align with romantic destiny.</p>
+                </div>
+                <div class="bonus-card">
+                    <div class="bonus-ribbon"><span class="bonus-free">FREE</span></div>
+                    <h4>Crush Guide</h4>
+                    <p>Helps you remove blocks and improve your love energy.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Limited-Time Offer -->
+        <section class="thankyou-offer-card">
+            <div class="offer-image">
+                <img src="image/soulmate2.png" alt="Romantic couple holding soulmate sketch">
+            </div>
+            <div class="offer-content">
+                <h3 class="offer-heading">Limited-Time Offer 💕</h3>
+                <h4 class="offer-title">Soulmate Meeting Date Prediction</h4>
+                <p class="offer-desc">Find out the exact date you'll meet your soulmate.</p>
+                <button type="button" class="btn btn-offer">Add This To My Order — ₹99 <span class="check-icon">✓</span></button>
+                <div class="offer-payment-icons">
+                    <span>Razorpay</span><span>PayPal</span><span>Visa</span><span>UPI</span>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <script>
+        window.addEventListener('DOMContentLoaded', function() {
+            var params = new URLSearchParams(window.location.search);
+            var total = params.get('total') || '489';
+            var orderId = params.get('orderId') || '#67348';
+            
+            document.getElementById('total-paid').textContent = '₹' + total;
+            document.getElementById('payment-amount').textContent = '₹' + total;
+            document.getElementById('order-id').textContent = orderId;
+
+            var heartsContainers = ['thankyou-hearts', 'thankyou-floating-hearts'];
+            var heartChars = ['\u2764\uFE0F', '\u2764', '\uD83D\uDC96', '\uD83D\uDC9B', '\uD83D\uDC9D', '\uD83D\uDC9E'];
+            heartsContainers.forEach(function(id) {
+                var container = document.getElementById(id);
+                if (container) {
+                    var count = id === 'thankyou-floating-hearts' ? 24 : 16;
+                    for (var i = 0; i < count; i++) {
+                        var h = document.createElement('span');
+                        h.textContent = heartChars[Math.floor(Math.random() * heartChars.length)];
+                        h.style.left = Math.random() * 100 + '%';
+                        h.style.top = Math.random() * 100 + '%';
+                        h.style.animationDuration = (5 + Math.random() * 8) + 's';
+                        h.style.animationDelay = Math.random() * 5 + 's';
+                        container.appendChild(h);
+                    }
+                }
+            });
+        });
+    </script>
+</body>
+</html>

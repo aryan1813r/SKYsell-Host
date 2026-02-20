@@ -1,0 +1,396 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EasyAstro - Discover Your Soulmate's Face</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600&family=Playfair+Display:wght@500;600;700&family=Poppins:wght@400;500;600;700&family=Inter:wght@400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Floating Color Particles -->
+    <div class="particles"></div>
+
+    <!-- Blur Throw Effect -->
+    <div class="blur-left"></div>
+    <div class="blur-right"></div>
+
+    <!-- Social Proof Notification Pop-up -->
+    <div class="notification-popup" id="notification-popup">
+        <div class="notification-content">
+            <span class="notification-name" id="notification-name">Anya from Jaipur</span>
+            <span class="notification-text">just got their soulmate sketch!</span>
+        </div>
+    </div>
+
+    <!-- Glass Marquee Header -->
+    <div class="marquee-glass" id="marquee">
+        <div class="marquee-glass-inner">
+            <span>🔥 Holi Fire Blast Offer — Buy Your Soulmate Sketch & Get 3 Free Readings 🎨</span>
+            <span>🔥 Holi Fire Blast Offer — Buy Your Soulmate Sketch & Get 3 Free Readings 🎨</span>
+        </div>
+    </div>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="holi-bg-pattern"></div>
+        <div class="container">
+            <div class="hero-content">
+                <h1 class="hero-title">See Your <span class="highlight">Soulmate's Face</span> — Before You Meet</h1>
+                <p class="hero-desc">Your soulmate is out there. But have you ever wondered what they look like? Stop guessing. Get a hand-drawn sketch of the face destined for you — and finally put your mind at peace.</p>
+                <a href="checkout.html" class="btn btn-primary btn-center">Yes! Reveal My Soulmate Now</a>
+                <p class="hero-note">Free consultation. You don't pay until you're 100% satisfied.</p>
+            </div>
+            <div class="hero-image">
+                <div class="floating-hearts" id="floating-hearts"></div>
+                <div class="hero-image-reveal" id="hero-image-reveal">
+                    <div class="hero-img-blurred"><img src="image/soulmate1.png" alt="Soulmate Sketch - Happy Couple"></div>
+                    <div class="hero-img-sharp"><img src="image/soulmate1.png" alt="Soulmate Sketch - Happy Couple"></div>
+                    <div class="hero-reveal-handle" id="hero-reveal-handle"><span>→</span></div>
+                </div>
+                <p class="hero-reveal-hint">Drag to reveal your soulmate</p>
+                <div class="image-badge">SOULMATE SKETCH + 3 Free Readings</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Stats Section -->
+    <section class="stats">
+        <div class="container">
+            <div class="stats-grid">
+                <div class="stat-item">
+                    <div class="stat-icon">👑</div>
+                    <p>5000+ Happy Customers</p>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-icon">⭐</div>
+                    <p>4.9 Average Rating</p>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-icon">💕</div>
+                    <p>1M+ Love Stories</p>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-icon">✓</div>
+                    <p>98% Success Rate</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- How It Works -->
+    <section class="how-it-works">
+        <div class="container">
+            <h2 class="section-title center">How It Works</h2>
+            <div class="cards-grid">
+                <div class="card">
+                    <div class="card-icon">📄</div>
+                    <h3>Share Your Details</h3>
+                    <p>Quick, simple, 100% confidential. Just your birth details and preferences — we handle the rest.</p>
+                </div>
+                <div class="card">
+                    <div class="card-icon">✨</div>
+                    <h3>Our Astrologer Begins</h3>
+                    <p>Our expert astrologers use ancient wisdom to create your personalized soulmate sketch.</p>
+                </div>
+                <div class="card">
+                    <div class="card-icon">✉️</div>
+                    <h3>Receive Your Revelation</h3>
+                    <p>Get your soulmate sketch + full astrolove report delivered via email or WhatsApp within 24–48 hours.</p>
+                </div>
+            </div>
+            <a href="checkout.html" class="btn btn-primary btn-center">Get My Soulmate Sketch — Start Now</a>
+        </div>
+    </section>
+
+    <!-- Past Work / Proof -->
+    <section class="past-work">
+        <div class="container">
+            <div class="past-work-content">
+                <h2 class="section-title">Real Sketches. Real Results.</h2>
+                <p class="section-desc">Imagine seeing the exact features of the person you're destined for. Our hand-drawn sketches have amazed thousands — with accuracy, beauty, and a personal resonance that clients call "uncanny."</p>
+                <ul class="past-work-features">
+                    <li>Hand-drawn art, unique to you.</li>
+                    <li>Rooted in astrology and psychic intuition.</li>
+                </ul>
+            </div>
+            <div class="past-work-mobile">
+                <button class="past-work-arrow prev" aria-label="Previous">←</button>
+                <div class="phone-mockup">
+                    <div class="phone-screen">
+                        <div class="phone-header">1 unread message</div>
+                        <div class="phone-body">
+                            <div class="past-work-slider">
+                                <div class="past-work-slide active">
+                                    <img src="image/slide1.png" alt="Soulmate sketch example 1">
+                                </div>
+                                <div class="past-work-slide">
+                                    <img src="image/slide2.webp" alt="Soulmate sketch example 2">
+                                </div>
+                                <div class="past-work-slide">
+                                    <img src="image/slide3.webp" alt="Soulmate sketch example 3">
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <button class="past-work-arrow next" aria-label="Next">→</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- What You Receive -->
+    <section class="what-you-receive">
+        <div class="holi-bg-pattern light"></div>
+        <div class="container">
+            <h2 class="section-title center">What You Receive</h2>
+            <div class="receive-list">
+                <div class="receive-item">
+                    <div class="receive-icon">📋</div>
+                    <div>
+                        <h3>Hand-Drawn Soulmate Portrait</h3>
+                        <p>A unique, personalized sketch of your future soulmate's face — created by our expert psychic artists. See the eyes, smile, and features of the one meant for you.</p>
+                    </div>
+                </div>
+                <div class="receive-item">
+                    <div class="receive-icon">💖</div>
+                    <div>
+                        <h3>100% Accurate Love Reading</h3>
+                        <p>An in-depth astrological reading about your love life and soulmate connection.</p>
+                    </div>
+                </div>
+                <div class="receive-item">
+                    <div class="receive-icon">⭐</div>
+                    <div>
+                        <h3>Money-Back Guarantee</h3>
+                        <p>Not 100% satisfied? We'll make it right — no questions asked. Your peace of mind is our priority.</p>
+                    </div>
+                </div>
+            </div>
+            <p class="receive-cta-text">Don't delay your destiny any longer, order now!</p>
+            <a href="checkout.html" class="btn btn-primary btn-center">Ready To Discover Love?</a>
+        </div>
+    </section>
+
+    <!-- What Our Clients Say - Marquee Testimonial Slider -->
+    <section class="testimonials">
+        <div class="container">
+            <h2 class="section-title center">What Our Clients Say</h2>
+            <div class="testimonial-slider">
+                <button class="testimonial-arrow prev" aria-label="Previous">←</button>
+                <div class="testimonial-track-wrapper">
+                    <div class="testimonial-track">
+                        <div class="testimonial-card">
+                            <div class="testimonial-stars">★★★★★</div>
+                            <blockquote class="testimonial-quote">The accuracy of the sketch to someone I met a month later is incredible. I'm a believer now. This service is worth any and more!</blockquote>
+                            <cite class="testimonial-author">— Priya S.</cite>
+                        </div>
+                        <div class="testimonial-card">
+                            <div class="testimonial-stars">★★★★★</div>
+                            <blockquote class="testimonial-quote">The entire process was so simple and the result was beyond my expectations. The sketch has a very calming presence.</blockquote>
+                            <cite class="testimonial-author">— Karan V.</cite>
+                        </div>
+                        <div class="testimonial-card">
+                            <div class="testimonial-stars">★★★★★</div>
+                            <blockquote class="testimonial-quote">This was a fun and surprisingly moving experience. The description of my soulmate's character felt very real and familiar.</blockquote>
+                            <cite class="testimonial-author">— Aisha B.</cite>
+                        </div>
+                        <div class="testimonial-card">
+                            <div class="testimonial-stars">★★★★★</div>
+                            <blockquote class="testimonial-quote">Absolutely loved the reading. It was so accurate and detailed. Highly recommend to anyone curious about their soulmate!</blockquote>
+                            <cite class="testimonial-author">— Rohan D.</cite>
+                        </div>
+                        <div class="testimonial-card">
+                            <div class="testimonial-stars">★★★★★</div>
+                            <blockquote class="testimonial-quote">I was skeptical at first, but the sketch matched my partner perfectly. This service truly delivers on its promise.</blockquote>
+                            <cite class="testimonial-author">— Meera K.</cite>
+                        </div>
+                        <div class="testimonial-card">
+                            <div class="testimonial-stars">★★★★★</div>
+                            <blockquote class="testimonial-quote">The soulmate sketch brought tears to my eyes. It felt like I was finally seeing someone I've been waiting for my whole life.</blockquote>
+                            <cite class="testimonial-author">— Vikram R.</cite>
+                        </div>
+                        <div class="testimonial-card">
+                            <div class="testimonial-stars">★★★★★</div>
+                            <blockquote class="testimonial-quote">Amazing experience from start to finish! The reading was insightful and the sketch was beautifully done. Worth every penny!</blockquote>
+                            <cite class="testimonial-author">— Neha P.</cite>
+                        </div>
+                        <!-- Duplicate set for seamless marquee loop -->
+                        <div class="testimonial-card">
+                            <div class="testimonial-stars">★★★★★</div>
+                            <blockquote class="testimonial-quote">The accuracy of the sketch to someone I met a month later is incredible. I'm a believer now. This service is worth any and more!</blockquote>
+                            <cite class="testimonial-author">— Priya S.</cite>
+                        </div>
+                        <div class="testimonial-card">
+                            <div class="testimonial-stars">★★★★★</div>
+                            <blockquote class="testimonial-quote">The entire process was so simple and the result was beyond my expectations. The sketch has a very calming presence.</blockquote>
+                            <cite class="testimonial-author">— Karan V.</cite>
+                        </div>
+                        <div class="testimonial-card">
+                            <div class="testimonial-stars">★★★★★</div>
+                            <blockquote class="testimonial-quote">This was a fun and surprisingly moving experience. The description of my soulmate's character felt very real and familiar.</blockquote>
+                            <cite class="testimonial-author">— Aisha B.</cite>
+                        </div>
+                        <div class="testimonial-card">
+                            <div class="testimonial-stars">★★★★★</div>
+                            <blockquote class="testimonial-quote">Absolutely loved the reading. It was so accurate and detailed. Highly recommend to anyone curious about their soulmate!</blockquote>
+                            <cite class="testimonial-author">— Rohan D.</cite>
+                        </div>
+                        <div class="testimonial-card">
+                            <div class="testimonial-stars">★★★★★</div>
+                            <blockquote class="testimonial-quote">I was skeptical at first, but the sketch matched my partner perfectly. This service truly delivers on its promise.</blockquote>
+                            <cite class="testimonial-author">— Meera K.</cite>
+                        </div>
+                        <div class="testimonial-card">
+                            <div class="testimonial-stars">★★★★★</div>
+                            <blockquote class="testimonial-quote">The soulmate sketch brought tears to my eyes. It felt like I was finally seeing someone I've been waiting for my whole life.</blockquote>
+                            <cite class="testimonial-author">— Vikram R.</cite>
+                        </div>
+                        <div class="testimonial-card">
+                            <div class="testimonial-stars">★★★★★</div>
+                            <blockquote class="testimonial-quote">Amazing experience from start to finish! The reading was insightful and the sketch was beautifully done. Worth every penny!</blockquote>
+                            <cite class="testimonial-author">— Neha P.</cite>
+                        </div>
+                    </div>
+                </div>
+                <button class="testimonial-arrow next" aria-label="Next">→</button>
+            </div>
+            <div class="social-links">
+                <span>Follow Us</span>
+                <a href="#" aria-label="Facebook">📘</a>
+                <a href="#" aria-label="Instagram">📷</a>
+                <a href="#" aria-label="Twitter">🐦</a>
+                <a href="#" aria-label="YouTube">▶️</a>
+                <a href="#" aria-label="Pinterest">📌</a>
+            </div>
+            <a href="checkout.html" class="btn btn-primary btn-center">Reveal My Soulmate Now — Limited Spots!</a>
+        </div>
+    </section>
+
+    <!-- Why Trust Us -->
+    <section class="why-trust">
+        <div class="container">
+            <div class="why-trust-content">
+                <h2 class="section-title">Why 5,000+ Clients Trust Us</h2>
+                <ul class="trust-list">
+                    <li><span class="check">✓</span> 98% accuracy — sketches that match real people</li>
+                    <li><span class="check">✓</span> Emergency email remedies when you need them</li>
+                    <li><span class="check">✓</span> Expert guidance to improve your relationships</li>
+                    <li><span class="check">✓</span> 100% confidential — your secrets stay safe</li>
+                </ul>
+                <p class="section-note">Join thousands. Order now and begin your journey to everlasting love.</p>
+            </div>
+            <div class="why-trust-image">
+                <img src="image/soulmate3.webp" alt="Happy couple with soulmate sketch">
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="faq">
+        <div class="container">
+            <h2 class="section-title center">Frequently Asked Questions</h2>
+            <div class="faq-list">
+                <div class="faq-item">
+                    <button class="faq-question">How accurate is the soulmate sketch? <span class="faq-icon"><span class="faq-icon-down">▼</span><span class="faq-icon-up">^</span></span></button>
+                    <div class="faq-answer">
+                        <p>Our sketches blend psychic intuition with astrological insights for a unique and personalized result. Many of our clients are amazed by the accuracy and personal resonance of their sketches.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-question">Will my personal details remain private? <span class="faq-icon"><span class="faq-icon-down">▼</span><span class="faq-icon-up">^</span></span></button>
+                    <div class="faq-answer">
+                        <p>Absolutely. All information you provide is strictly confidential and protected with the highest security standards. We never share your data with third parties.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-question">How will I receive my sketch? <span class="faq-icon"><span class="faq-icon-down">▼</span><span class="faq-icon-up">^</span></span></button>
+                    <div class="faq-answer">
+                        <p>You will receive your high-quality digital sketch and detailed psychic reading via the email or WhatsApp number you provide during checkout, typically within 24–48 hours.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-question">What if I'm not satisfied? <span class="faq-icon"><span class="faq-icon-down">▼</span><span class="faq-icon-up">^</span></span></button>
+                    <div class="faq-answer">
+                        <p>Your satisfaction is our top priority. We offer a full, no-questions-asked money-back guarantee if you're not completely happy with your soulmate sketch and reading.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-question">Can I get more details about my soulmate? <span class="faq-icon"><span class="faq-icon-down">▼</span><span class="faq-icon-up">^</span></span></button>
+                    <div class="faq-answer">
+                        <p>Yes! We offer a 'Full Revelation' upgrade package that provides a more comprehensive report, including a detailed breakdown of physical traits, personality characteristics, and a love timeline.</p>
+                    </div>
+                </div>
+            </div>
+            <a href="#" class="faq-policy-link">Policy &amp; Support</a>
+        </div>
+    </section>
+
+    <!-- Sticky Footer -->
+    <footer class="sticky-footer">
+        <div class="footer-ripple-container"></div>
+        <div class="container">
+            <div class="sticky-footer-content" id="sticky-footer-content">
+                <div class="sticky-footer-left">
+                    <div class="sticky-footer-timer">
+                        <span class="sticky-footer-label">Offer Ends In:</span>
+                        <div class="sticky-footer-countdown">
+                            <div class="timer-block">
+                                <span class="timer-num" id="footer-min">24</span>
+                                <span class="timer-label">MIN</span>
+                            </div>
+                            <span class="timer-sep">:</span>
+                            <div class="timer-block">
+                                <span class="timer-num" id="footer-sec">00</span>
+                                <span class="timer-label">SEC</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="sticky-footer-price">
+                        <span class="footer-price-old">1999</span>
+                        <span class="footer-price-new">489</span>
+                    </div>
+                </div>
+                <a href="checkout.html" class="btn btn-reveal" id="reveal-btn"><span class="btn-reveal-desktop">Reveal My Soulmate</span><span class="btn-reveal-mobile">Reveal Now</span></a>
+            </div>
+            <div class="offer-expired" id="offer-expired" style="display: none;">
+                <span>Offer Expired</span>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+    <script>
+        (function(){
+            const colors = ['#FF4D6D','#FF758F','#FF8FA3','#FFC2D1'];
+            for(let i=0;i<15;i++){
+                const p=document.createElement("span");
+                p.style.left=Math.random()*100+"%";
+                p.style.background=colors[Math.floor(Math.random()*colors.length)];
+                p.style.animationDuration=(5+Math.random()*5)+"s";
+                p.style.animationDelay=Math.random()*5+"s";
+                document.querySelector(".particles").appendChild(p);
+            }
+        })();
+    </script>
+    <script>
+        (function(){
+            const rippleColors = ['#FF4D6D','#FF758F','#FF8FA3'];
+            const container = document.querySelector(".footer-ripple-container");
+            if(!container) return;
+            setInterval(() => {
+                const r = document.createElement("div");
+                r.className = "footer-ripple";
+                r.style.width = r.style.height = "80px";
+                r.style.left = Math.random()*100 + "%";
+                r.style.top = Math.random()*100 + "%";
+                r.style.background = rippleColors[Math.floor(Math.random()*rippleColors.length)];
+                container.appendChild(r);
+                setTimeout(() => r.remove(), 2000);
+            }, 2000);
+        })();
+    </script>
+</body>
+</html>
